@@ -1,0 +1,22 @@
+# Test requirements for Hum-to-Music AI
+
+# Core testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-xdist>=3.0.0
+
+# Performance and memory testing
+psutil>=5.9.0
+memory-profiler>=0.60.0
+
+# Audio testing utilities
+scipy>=1.7.0
+scikit-learn>=1.0.0
+
+# Mocking and fixtures
+pytest-mock>=3.10.0
+responses>=0.22.0
+
+# Test reporting
+pytest-html>=3.1.0
+coverage>=7.0.0
