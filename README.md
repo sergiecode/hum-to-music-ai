@@ -355,19 +355,25 @@ We welcome contributions! Areas for improvement:
 
 ---
 
-## 📄 License
-
-This project is open source. Feel free to use, modify, and distribute for both personal and commercial projects.
-
----
-
 ## 👨‍💻 About the Creator
 
 **Sergie Code** is a software engineer and educator who creates AI tools for musicians and creative professionals. 
 
-🎬 **YouTube**: Teaching programming, AI, and creative technology  
-🚀 **Mission**: Making advanced AI accessible to artists and creators  
-💡 **Focus**: Practical tools that solve real creative challenges
+- 📸 Instagram: https://www.instagram.com/sergiecode
+
+- 🧑🏼‍💻 LinkedIn: https://www.linkedin.com/in/sergiecode/
+
+- 📽️Youtube: https://www.youtube.com/@SergieCode
+
+- 😺 Github: https://github.com/sergiecode
+
+- 👤 Facebook: https://www.facebook.com/sergiecodeok
+
+- 🎞️ Tiktok: https://www.tiktok.com/@sergiecode
+
+- 🕊️Twitter: https://twitter.com/sergiecode
+
+- 🧵Threads: https://www.threads.net/@sergiecode
 
 ### More AI Tools for Musicians Coming Soon:
 - Beat generation from audio samples
